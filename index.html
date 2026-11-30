@@ -271,7 +271,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 @keyframes slShine{0%{left:-60%}18%{left:105%}36%,100%{left:-60%}}
 .sl-w{display:inline-block;animation:slPop 4.8s ease-in-out infinite}
 .sl-a{animation-delay:.5s}.sl-b{animation-delay:1.1s}.sl-c{animation-delay:1.7s}
-@keyframes slPop{0%,22%,100%{color:inherit;transform:none;text-shadow:none}8%{color:#fff;transform:translateY(-2px) scale(1.18);text-shadow:0 0 14px currentColor}}
+@keyframes slPop{0%,22%,100%{color:inherit;transform:none;text-shadow:none}8%{color:#0F2A4A;transform:translateY(-2px) scale(1.18);text-shadow:0 0 12px rgba(11,79,156,.45)}}
 @media(prefers-reduced-motion:reduce){.sl-w,.hero-badge::after{animation:none}}
 .badge-dot{width:5px;height:5px;background:var(--amber);border-radius:50%;animation:bPulse 2s ease-in-out infinite}
 @keyframes bPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.3;transform:scale(.6)}}
@@ -759,7 +759,7 @@ footer{background:#0F3A6B;padding:3rem 5% 2rem;border-top:1px solid var(--border
 .s-title.ul-on::after{transform:scaleX(1)}
 [style*="text-align:center"] .s-title::after{margin-inline:auto;transform-origin:center}
 .btn-amber{animation:btnPulse 3.2s ease-in-out infinite}
-@keyframes btnPulse{0%,100%{box-shadow:0 0 0 0 rgba(245,158,11,0)}50%{box-shadow:0 0 26px 2px rgba(245,158,11,.38)}}
+@keyframes btnPulse{0%,100%{box-shadow:0 0 0 0 rgba(11,79,156,0)}50%{box-shadow:0 0 26px 2px rgba(11,79,156,.38)}}
 .btn-amber:hover{animation:none}
 .team-card,.stat-mini,.rev-card{transition:background var(--tr),border-color var(--tr),transform .35s cubic-bezier(.23,1,.32,1),box-shadow .35s}
 .team-card:hover,.stat-mini:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(0,0,0,.35)}
@@ -785,7 +785,7 @@ footer{background:#0F3A6B;padding:3rem 5% 2rem;border-top:1px solid var(--border
 .rev-card:nth-child(2) .rev-stars{animation-delay:.6s}.rev-card:nth-child(3) .rev-stars{animation-delay:1.2s}
 @keyframes starGlow{0%,100%{text-shadow:none}50%{text-shadow:0 0 12px rgba(245,158,11,.85)}}
 .team-avatar{animation:avRing 4s ease-in-out infinite}
-@keyframes avRing{0%,100%{box-shadow:0 0 0 0 rgba(245,158,11,0)}50%{box-shadow:0 0 0 6px rgba(245,158,11,.12)}}
+@keyframes avRing{0%,100%{box-shadow:0 0 0 0 rgba(11,79,156,0)}50%{box-shadow:0 0 0 6px rgba(11,79,156,.12)}}
 .stat-card-main{animation:cardFloat 6s ease-in-out infinite}
 @keyframes cardFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
 .nav-links a:hover{letter-spacing:.09em}
@@ -1017,7 +1017,7 @@ footer{background:#0F3A6B;padding:3rem 5% 2rem;border-top:1px solid var(--border
 .mx-chev{display:none}
 @keyframes mxIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
 @keyframes icoBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
-@keyframes icoGlow{0%,100%{box-shadow:0 0 0 0 rgba(245,158,11,0)}50%{box-shadow:0 0 14px 1px rgba(245,158,11,.35)}}
+@keyframes icoGlow{0%,100%{box-shadow:0 0 0 0 rgba(11,79,156,0)}50%{box-shadow:0 0 14px 1px rgba(11,79,156,.35)}}
 .f-social .social-ico{animation:icoBob 3s ease-in-out infinite,icoGlow 3s ease-in-out infinite}
 .f-social .social-ico:nth-child(2){animation-delay:.25s}.f-social .social-ico:nth-child(3){animation-delay:.5s}.f-social .social-ico:nth-child(4){animation-delay:.75s}.f-social .social-ico:nth-child(5){animation-delay:1s}
 .f-social .social-ico:hover,.f-social .social-ico:active{animation-play-state:paused;transform:translateY(-6px) scale(1.12)}
@@ -1178,6 +1178,42 @@ footer-btm,.footer-btm{border-top-color:rgba(255,255,255,.14)!important}
 .ld-fill{background:linear-gradient(90deg,#083F80,#2F7BD0)!important}
 .ld-bar{background:rgba(11,79,156,.15)!important}
 .ld-pct,.ld-logo b,.ld-logo em{color:#0B4F9C!important}
+#portfoy{background:#2B2F36!important;--ice:#fff;--mist:rgba(255,255,255,.72);--card:#353A42;--border:rgba(255,255,255,.13);--amber:#FBBF24;--amber2:#FBBF24}
+#portfoy .s-title,#portfoy h2,#portfoy h3{color:#fff}
+#portfoy .s-title em{color:#FBBF24}
+#portfoy .s-body,#portfoy .s-eye+p{color:rgba(255,255,255,.75)}
+#portfoy .s-body{font-size:.88rem;font-weight:300;color:rgba(255,255,255,0.67);line-height:1.85;margin-top:.9rem}#portfoy .pf-item{position:relative;margin:0;overflow:hidden;border:1px solid var(--border);border-radius:var(--r);aspect-ratio:4/3.4;background:#2F343B}
+#kariyer{background:#2B2F36!important;--ice:#fff;--mist:rgba(255,255,255,.72);--card:#353A42;--border:rgba(255,255,255,.13);--amber:#FBBF24;--amber2:#FBBF24}
+#kariyer .s-title,#kariyer h2,#kariyer h3{color:#fff}
+#kariyer .s-title em{color:#FBBF24}
+#kariyer .s-body,#kariyer .s-eye+p{color:rgba(255,255,255,.75)}
+#kariyer .s-body{font-size:.88rem;font-weight:300;color:rgba(255,255,255,0.67);line-height:1.85;margin-top:.9rem}#kariyer .career-card-b{font-size:.85rem;color:rgba(255,255,255,0.71);line-height:1.8;margin-bottom:1.3rem}#kariyer .career-req{font-size:.78rem;color:rgba(255,255,255,0.77)}#kariyer .career-note{font-size:.76rem;color:rgba(255,255,255,0.57);margin-top:1rem;line-height:1.7}#kariyer .career-step-b{font-size:.78rem;color:rgba(255,255,255,0.67);line-height:1.7}#kariyer .av-b{font-size:.82rem;color:rgba(255,255,255,0.67);line-height:1.7}
+#sss{background:#2B2F36!important;--ice:#fff;--mist:rgba(255,255,255,.72);--card:#353A42;--border:rgba(255,255,255,.13);--amber:#FBBF24;--amber2:#FBBF24}
+#sss .s-title,#sss h2,#sss h3{color:#fff}
+#sss .s-title em{color:#FBBF24}
+#sss .s-body,#sss .s-eye+p{color:rgba(255,255,255,.75)}
+#sss .faq-a{font-size:.82rem;color:rgba(255,255,255,0.67);line-height:1.75;padding:0 1.6rem 1.4rem;}
+
+.hero-sub{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-text-fill-color:currentColor!important;animation:none!important;color:#2B4468!important;opacity:1!important}
+.social-ico.s-ig{background:#0B4F9C!important;border-color:#0B4F9C!important}
+.social-ico.s-ig svg rect:first-of-type{fill:#0B4F9C!important}
+.hero-badge{animation:fuUp .6s ease .3s forwards!important}
+.hero-badge::after{display:none!important}
+
+.social-ico.s-ig{background:rgba(37,211,102,.08)!important;border-color:var(--border)!important}
+.social-ico.s-ig svg rect:first-of-type{fill:url(#igGradF)!important}
+#portfoy .pf-item figcaption span,.pf-item figcaption span{font-size:1.05rem!important;color:#fff!important;letter-spacing:.14em!important;font-weight:600!important;text-shadow:0 1px 8px rgba(0,0,0,.55)}
+.hero-badge{isolation:isolate}
+.hero-badge::after{display:block!important;content:'';position:absolute;top:-10%;bottom:-10%;left:-45%;width:34%;z-index:-1;background:linear-gradient(100deg,transparent,rgba(11,79,156,.2),transparent);transform:skewX(-20deg);animation:badgeSweep 3.2s ease-in-out 1.2s infinite alternate!important;pointer-events:none}
+@keyframes badgeSweep{from{left:-45%}to{left:112%}}
+.sl-w{animation:slPop 4.8s ease-in-out infinite!important}.sl-a{animation-delay:.5s!important}.sl-b{animation-delay:1s!important}.sl-c{animation-delay:1.5s!important}
+
+a[href^="mailto:"]{white-space:nowrap}
+@media(max-width:600px){
+footer a[href^="mailto:"],footer .f-contact a[href^="mailto:"]{font-size:clamp(.66rem,3.3vw,.84rem)!important;letter-spacing:0!important}
+.c-item a[href^="mailto:"],.c-item .c-val{white-space:nowrap;font-size:clamp(.7rem,3.5vw,.9rem)}
+#kariyer a[href^="mailto:"]{white-space:normal;overflow-wrap:anywhere}
+}
 </style>
 </head>
 <body>
@@ -1700,7 +1736,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="c-info">
         <div class="c-item"><div class="c-ico"><svg class="icon-line" viewBox="0 0 24 24"><use href="#ic-pin"/></svg></div><div><div class="c-lbl">Adres</div><div class="c-val">Adnan Kahveci Bulvarı, Menekşe 1. Sokak No: 2E<br/>Bahçelievler / İstanbul</div></div></div>
         <div class="c-item"><div class="c-ico"><svg class="icon-line" viewBox="0 0 24 24"><use href="#ic-phone"/></svg></div><div><div class="c-lbl">Sabit Telefon</div><div class="c-val"><a href="tel:02124411500">0212 441 15 00</a></div></div></div>
-        <div class="c-item"><div class="c-ico"><svg class="icon-line" viewBox="0 0 24 24"><use href="#ic-message"/></svg></div><div><div class="c-lbl">Cep / WhatsApp</div><div class="c-val"><a data-wa="https://wa.me/905334206936?text=Merhaba%2C%20gayrimenkulüm%20için%20ücretsiz%20değerleme%20almak%20istiyorum." role="button" tabindex="0">0533 420 69 36</a></div></div></div>
+        <div class="c-item"><div class="c-ico"><svg class="icon-line" viewBox="0 0 24 24"><use href="#ic-message"/></svg></div><div><div class="c-lbl">Cep</div><div class="c-val"><a data-wa="https://wa.me/905334206936?text=Merhaba%2C%20gayrimenkulüm%20için%20ücretsiz%20değerleme%20almak%20istiyorum." role="button" tabindex="0">0533 420 69 36</a></div></div></div>
         <div class="c-item"><div class="c-ico"><svg class="icon-line" viewBox="0 0 24 24"><use href="#ic-mail"/></svg></div><div><div class="c-lbl">E-mail</div><div class="c-val"><a href="mailto:bahcelievlerkuzey@turyap.com.tr">bahcelievlerkuzey@turyap.com.tr</a></div></div></div>
         <div class="c-item"><div class="c-ico"><svg class="icon-line" viewBox="0 0 24 24"><use href="#ic-clock"/></svg></div><div><div class="c-lbl">Çalışma Saatleri</div><div class="c-val">Hafta içi 09:00 – 19:00<br/>Cumartesi 10:00 – 18:00</div></div></div>
       </div>
@@ -1801,7 +1837,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="f-head">İletişim</div>
       <div class="f-links">
         <a href="tel:02124411500">0212 441 15 00</a>
-        <a data-wa="https://wa.me/905334206936" role="button" tabindex="0">WhatsApp: 0533 420 69 36</a>
+        <a data-wa="https://wa.me/905334206936" role="button" tabindex="0">0533 420 69 36</a>
         <a href="mailto:bahcelievlerkuzey@turyap.com.tr">bahcelievlerkuzey@turyap.com.tr</a>
         <span class="f-addr">Adnan Kahveci Bulvarı, Menekşe 1. Sokak No: 2E</span>
         <span class="f-addr">Bahçelievler, İstanbul</span>
