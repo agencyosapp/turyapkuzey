@@ -1415,6 +1415,9 @@ a.fc-row:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3)
 
 .hero-badge{background:rgba(11,79,156,.17)!important;border-color:rgba(11,79,156,.35)!important}
 .hero-badge::after{background:linear-gradient(90deg,rgba(255,255,255,0),#fff 40%,#fff 60%,rgba(255,255,255,0))!important;box-shadow:0 0 10px 4px rgba(255,255,255,.9)!important;opacity:1!important}
+
+.hero-badge::after{width:3mm!important;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.6) 50%,rgba(255,255,255,0))!important;box-shadow:none!important;filter:blur(.4px)!important;opacity:0;animation:badgePass 5s ease-in-out 1.2s infinite!important}
+@keyframes badgePass{0%{left:-3%;opacity:0}3%{opacity:1}17%{left:98%;opacity:1}20%{left:98%;opacity:1}34%{left:-3%;opacity:1}37%{left:-3%;opacity:0}100%{left:-3%;opacity:0}}
 </style>
 </head>
 <body>
