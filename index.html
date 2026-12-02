@@ -1418,6 +1418,19 @@ a.fc-row:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3)
 
 .hero-badge::after{width:3mm!important;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.6) 50%,rgba(255,255,255,0))!important;box-shadow:none!important;filter:blur(.4px)!important;opacity:0;animation:badgePass 5s ease-in-out 1.2s infinite!important}
 @keyframes badgePass{0%{left:-3%;opacity:0}3%{opacity:1}17%{left:98%;opacity:1}20%{left:98%;opacity:1}34%{left:-3%;opacity:1}37%{left:-3%;opacity:0}100%{left:-3%;opacity:0}}
+
+/* kuyruklu yıldız */
+.hero-badge::after{width:75px!important;top:0!important;bottom:0!important;background:linear-gradient(90deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.18) 45%,rgba(255,255,255,.5) 88%,rgba(255,255,255,.9) 96.5%,rgba(255,255,255,0) 100%)!important;border-radius:0 50% 50% 0;filter:blur(.5px)!important;transform:skewX(-20deg)!important;animation:cometPass 5s ease-in-out 1.2s infinite!important}
+@keyframes cometPass{0%{left:-80px;opacity:0;transform:skewX(-20deg) scaleX(1)}3%{opacity:1}18%{left:100%;opacity:1;transform:skewX(-20deg) scaleX(1)}19%{left:100%;opacity:1;transform:skewX(-20deg) scaleX(-1)}34%{left:-80px;opacity:1;transform:skewX(-20deg) scaleX(-1)}37%{left:-80px;opacity:0;transform:skewX(-20deg) scaleX(-1)}100%{left:-80px;opacity:0;transform:skewX(-20deg) scaleX(1)}}
+
+/* kuyruklu yıldız: damla şekli + iz */
+.hero-badge::after{width:90px!important;height:14px!important;top:50%!important;bottom:auto!important;margin-top:-7px;border-radius:0!important;filter:none!important;
+ background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.5) 55%,#fff 100%)!important;
+ -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 20' preserveAspectRatio='none'%3E%3Cpath d='M0 10 L91 2 A8 8 0 0 1 91 18 Z'/%3E%3C/svg%3E") center/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 20' preserveAspectRatio='none'%3E%3Cpath d='M0 10 L91 2 A8 8 0 0 1 91 18 Z'/%3E%3C/svg%3E") center/100% 100% no-repeat;
+ transform:none!important;animation:cometPass2 5s ease-in-out 1.2s infinite!important}
+@keyframes cometPass2{0%{left:-95px;opacity:0;transform:scaleX(1)}3%{opacity:1}18%{left:calc(100% + 5px);opacity:1;transform:scaleX(1)}19%{left:calc(100% + 5px);opacity:1;transform:scaleX(-1)}34%{left:-95px;opacity:1;transform:scaleX(-1)}37%{left:-95px;opacity:0;transform:scaleX(-1)}100%{left:-95px;opacity:0;transform:scaleX(1)}}
+.hero-badge::before{content:'';position:absolute;left:0;right:0;top:50%;height:3px;margin-top:-1.5px;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.55) 50%,rgba(255,255,255,0));filter:blur(1px);opacity:0;clip-path:inset(0 100% 0 0);animation:cometTrail 5s ease-in-out 1.2s infinite}
+@keyframes cometTrail{0%{opacity:0;clip-path:inset(0 100% 0 0)}3%{opacity:1}18%{opacity:1;clip-path:inset(0 0 0 0)}18.5%{opacity:1;clip-path:inset(0 0 0 100%)}34%{opacity:1;clip-path:inset(0 0 0 0)}45%{opacity:0;clip-path:inset(0 0 0 0)}100%{opacity:0;clip-path:inset(0 100% 0 0)}}
 </style>
 </head>
 <body>
