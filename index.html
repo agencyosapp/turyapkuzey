@@ -1460,6 +1460,13 @@ a.fc-row:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.3)
 .nav-links{gap:1.2rem!important}
 @media(max-width:1250px){.nav-links a{font-size:.68rem!important;letter-spacing:.03em!important}.nav-links{gap:.8rem!important}}
 .stat-card-main{justify-content:flex-start!important;padding-top:3rem!important;padding-bottom:9.5rem!important;min-height:400px!important}
+
+/* tıklayınca çıkan siyah çerçeve kalksın; klavye ile gezinenlere mavi halka */
+a,button,[role=button],summary,.faq-q,.svc-card,.fold-btn{-webkit-tap-highlight-color:transparent;outline:none!important}
+a:focus,button:focus,[role=button]:focus,.faq-q:focus,.svc-card:focus,.fold-btn:focus{outline:none!important;box-shadow:none}
+a:focus-visible,button:focus-visible,[role=button]:focus-visible,.fold-btn:focus-visible{outline:2px solid rgba(11,79,156,.55)!important;outline-offset:3px}
+.fold-btn:focus:not(:focus-visible){box-shadow:none}
+#wa-tip{background:#0F3A6B!important;color:#fff!important;border:0!important;backdrop-filter:none!important;border-radius:6px!important;padding:.55rem 1rem!important;font-size:.74rem!important;font-weight:600;box-shadow:0 6px 20px rgba(15,58,107,.35)}
 </style>
 </head>
 <body>
